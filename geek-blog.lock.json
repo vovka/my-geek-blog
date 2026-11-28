@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "engine": {
     "repository": "https://github.com/geek-blog/blog-engine.git",
-    "commit": "a8f09d101a7454eb2eb1c1783bdadc1132ba1ea0",
+    "commit": "87a245016bed64f18632ca9aefa37a327f70d365",
     "package": "blog-engine",
     "commands": [
       "setup",
