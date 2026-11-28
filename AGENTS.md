@@ -1,7 +1,7 @@
 # Repository Guidance
 
-This history is the shared Geek Blog content source for two independent deployments:
-`vovka/my-geek-blog` serves production and `vovka/my-geek-blog-test` serves testing.
+This history is the Geek Blog content source for one deployment: `vovka/my-geek-blog` serves
+`blog.shcherbyna.me`. Drafts ship on that site and are revealed only with `?drafts`.
 
 - Depend only on `file:.yalc/blog-engine` at runtime.
 - Pin the exact canonical `geek-blog/blog-engine` SHA in `geek-blog.lock.json`.
@@ -9,9 +9,9 @@ This history is the shared Geek Blog content source for two independent deployme
 - Keep `package-lock.json` tracked and `.yalc/`, `yalc.lock`, and `.geek-blog/` ignored.
 - Use the same `npm run build` path locally and in Actions.
 - Read the site URL, profile, robots policy, and analytics identifiers from the GitHub Pages environment.
-- Keep production analytics and indexable resources isolated from test analytics and noindex resources.
+- Keep draft posts out of sitemaps, listings, and indexable resources until their `.draft` marker is removed.
 - Keep Giscus repository/category IDs stable when changing the repository path.
-- Keep Giscus canonical backlinks on `https://blog.shcherbyna.me` in both deployments.
+- Keep Giscus canonical backlinks on `https://blog.shcherbyna.me` in the production site.
 - Use the private enhancer only through `npm run enhance` and `GEEK_BLOG_TOKEN`.
 
 ## Sharing Posts (distribution)
@@ -25,6 +25,12 @@ Bare links from LinkedIn, Telegram or chat apps arrive with no referrer and show
   the author asked for (default: `linkedin`).
 - Never put UTM parameters in the post's canonical URL, sitemap, internal links, or Giscus backlink.
 - Every post needs a non-empty `excerpt`; it becomes the `<meta name="description">` of the static page.
+## Draft conventions
+
+- Keep drafts in `content/posts/` as `*.draft.md` (or with `draft: true` frontmatter).
+- Preview them at `/?drafts` and `/<slug>?drafts`; see `docs/features/drafts-query-param.md`.
+- Query-string visibility is not access control: do not put secrets in drafts.
+
 ## Article conventions
 
 - Every article starts with a TL;DR right after the front matter (and after the italic lead-in, if any), as a

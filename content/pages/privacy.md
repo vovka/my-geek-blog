@@ -12,7 +12,7 @@ unloaded.
 
 If accepted, browser, device, network, page, and interaction data may be sent to Google and Microsoft under
 their respective terms. The blog does not intentionally attach names, email addresses, or authenticated user
-identities to analytics events. Test and production sites use separate analytics properties and project IDs.
+identities to analytics events. The blog uses one production analytics property and project.
 
 You can accept or reject analytics in the consent banner. To change your choice later, use the Analytics
 preferences control when available, or clear this site's local storage and reload the page.
