@@ -4,7 +4,7 @@ date: "2026-11-03"
 author: "Volodymyr Shcherbyna"
 category: "AI"
 excerpt: "How to manage many AI agents when your mind works like an ADHD mind. My Claude Code workers lost context, waited on permission prompts and left decisions everywhere. The desk is one Claude session that sends briefs, collects decision cards and keeps a board in plain files."
-coverImage: "https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/desk-one-chat-for-many-coding-agents/cover.jpg"
+coverImage: "/images/desk-one-chat-for-many-coding-agents/cover.jpg"
 tags:
   - AI agents
   - Claude Code
@@ -139,7 +139,7 @@ the desk asking me which one to park. At least it asks.
 
 ## Update, December 2026: Claude Duet
 
-![A cloud character singing into a phone and a laptop character with a terminal screen perform a duet on a warmly lit stage](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/desk-one-chat-for-many-coding-agents/claude-duet.jpg)
+![A cloud character singing into a phone and a laptop character with a terminal screen perform a duet on a warmly lit stage](/images/desk-one-chat-for-many-coding-agents/claude-duet.jpg)
 
 Around the time I wrote this, Anthropic released Claude Duet. It does almost exactly what my desk does, as a product.
 

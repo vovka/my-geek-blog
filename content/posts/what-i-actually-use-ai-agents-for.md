@@ -4,7 +4,7 @@ date: "2026-11-03"
 author: "Volodymyr Shcherbyna"
 category: "AI"
 excerpt: "AI agents are a proxy for almost everything I do on a computer: code, job search, a mentor bot, an automated art shop, a book, email, search and my own Ubuntu. Then I checked the story against my own session logs."
-coverImage: "https://chatgpt.com/unauth-mweb/shared-post/image/download?post_id=m_6b2995dab8c0819195f8b6a5bcafa664&attachment_id=m_6b2995dab8c0819195f8b6a5bcafa664-attachment-0&message_id=b17da3dd-e7cd-4966-b2e7-1c43afdb3c5a&part_index=0"
+coverImage: "/images/what-i-actually-use-ai-agents-for/cover.jpg"
 tags:
   - AI agents
   - Claude Code
@@ -129,7 +129,7 @@ I checked this story against my own logs: Claude Code and Codex sessions, and th
 conversations. A script took the first prompts of each session, and Haiku, a small and cheap model, gave each one
 a task type.
 
-![Pie chart of my AI sessions by task type: job search 26%, code review 13%, features 11%, other 14%, and eight smaller types from 3% to 6%](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/what-i-actually-use-ai-agents-for/use-cases-pie.svg)
+![Pie chart of my AI sessions by task type: job search 26%, code review 13%, features 11%, other 14%, and eight smaller types from 3% to 6%](/images/what-i-actually-use-ai-agents-for/use-cases-pie.svg)
 
 *All 21 task types I found, with the ten smallest merged into "Other". The share counts sessions, not time:
 scripted pipelines such as job search and code review run many short sessions.*

@@ -4,7 +4,7 @@ date: "2026-10-28"
 author: "Volodymyr Shcherbyna"
 category: "AI"
 excerpt: "A GitHub issue goes in, three stacked pull requests come out. What each stage of my software factory does, what worked on a real repository, and the one step I did not build: recording and transcribing the customer conversation."
-coverImage: "https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/automated-ai-sdlc/cover.jpg"
+coverImage: "/images/automated-ai-sdlc/cover.jpg"
 tags:
   - AI-assisted development
   - agentic software engineering
