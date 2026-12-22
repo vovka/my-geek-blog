@@ -4,7 +4,7 @@ date: "2026-10-24"
 author: "Volodymyr Shcherbyna"
 category: "AI"
 excerpt: "Why I think manually guiding coding agents through the SDLC is already outdated—and why human engineers should focus on defining and evolving the architectural boundaries of autonomous software factories."
-coverImage: "/images/stop-prompting-ai-build-the-factory/cover.jpg"
+coverImage: "https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/cover.jpg"
 tags:
   - AI-assisted development
   - software factories
@@ -28,7 +28,7 @@ My experiments with software factories suggest that today's AI is already capabl
 
 Of course, I'm not talking about giving an AI agent unrestricted access to a codebase and hoping for the best. I'm talking about a properly configured software factory, with quality gates, guardrails, and automated verification throughout the entire SDLC.
 
-![Code boxes moving through planning, coding, testing, verification and deployment stations](/images/stop-prompting-ai-build-the-factory/sdlc-conveyor.jpg)
+![Code boxes moving through planning, coding, testing, verification and deployment stations](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/sdlc-conveyor.jpg)
 
 *A properly configured factory carries work through every SDLC stage without a human steering each step.*
 
@@ -48,7 +48,7 @@ That is why **architecture must be the primary boundary for AI.**
 
 Architecture is not only a diagram of components and dependencies. It must define the limits within which the factory is allowed to operate. We need to specify what components the application consists of, how those components may interact, and what structural constraints the code must satisfy: maximum file size, class size, and function size; limits on the number of files in a directory; limits on directory nesting; and any other rules necessary to keep the system understandable.
 
-![An engineer outside a glowing boundary enclosing a robotic software factory](/images/stop-prompting-ai-build-the-factory/architecture-boundary.jpg)
+![An engineer outside a glowing boundary enclosing a robotic software factory](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/architecture-boundary.jpg)
 
 *Architecture defines the boundary inside which the factory may operate autonomously.*
 
@@ -56,7 +56,7 @@ The purpose of these constraints is not to limit AI's creativity for its own sak
 
 There is another architectural requirement that matters most when the system fails: **the code must remain understandable under pressure.** When the system goes down at 2 a.m., an engineer should be able to step in and, within a reasonable amount of time, determine where the failure occurred without having previously read the code. The architecture must make the system's boundaries, dependencies, and failure paths clear enough that an engineer can quickly locate the breakage and begin restoring service.
 
-![An engineer running toward a flashing red alarm on the factory conveyor](/images/stop-prompting-ai-build-the-factory/alarm-at-2am.jpg)
+![An engineer running toward a flashing red alarm on the factory conveyor](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/alarm-at-2am.jpg)
 
 *When the system fails at 2 a.m., the architecture should make the failure path easy to trace.*
 
@@ -74,7 +74,7 @@ The engineer then reviews the request and makes a decision.
 
 If the feature genuinely requires architectural changes, we revise the architecture, redraw the diagrams, rewire the components, and send the task back to the factory.
 
-![A robot pointing at a diagram while an engineer redraws the blueprint](/images/stop-prompting-ai-build-the-factory/redrawing-the-blueprint.jpg)
+![A robot pointing at a diagram while an engineer redraws the blueprint](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/redrawing-the-blueprint.jpg)
 
 *When a task crosses the boundary, the factory escalates and the engineer redraws the blueprint.*
 
@@ -90,7 +90,7 @@ But I think this is where software engineering is heading in the very near futur
 
 If you're still manually prompting agents, invoking dozens of skills, and moving tasks between SDLC stages yourself, you're probably automating at the wrong level.
 
-![An engineer poking coding robots with a stick at their desks](/images/stop-prompting-ai-build-the-factory/poking-ai-with-a-stick.jpg)
+![An engineer poking coding robots with a stick at their desks](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/stop-prompting-ai-build-the-factory/poking-ai-with-a-stick.jpg)
 
 *Manually directing agents one task at a time: the workflow I think we should leave behind.*
 

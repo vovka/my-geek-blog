@@ -129,7 +129,7 @@ I checked this story against my own logs: Claude Code and Codex sessions, and th
 conversations. A script took the first prompts of each session, and Haiku, a small and cheap model, gave each one
 a task type.
 
-![Pie chart of my AI sessions by task type: job search 26%, code review 13%, features 11%, other 14%, and eight smaller types from 3% to 6%](/images/what-i-actually-use-ai-agents-for/use-cases-pie.svg)
+![Pie chart of my AI sessions by task type: job search 26%, code review 13%, features 11%, other 14%, and eight smaller types from 3% to 6%](https://raw.githubusercontent.com/vovka/my-geek-blog-test/main/public/images/what-i-actually-use-ai-agents-for/use-cases-pie.svg)
 
 *All 21 task types I found, with the ten smallest merged into "Other". The share counts sessions, not time:
 scripted pipelines such as job search and code review run many short sessions.*
